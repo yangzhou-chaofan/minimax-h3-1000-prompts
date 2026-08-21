@@ -1,10 +1,21 @@
 # MiniMax H3 — 1,000-Prompt Curation
 
+[![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-1%2C000%20clips%20%E2%80%94%20every%20prompt%20%E2%80%94%20every%20style-neta.art-blue)](https://neta.art/use-cases/en/h3-1000-prompt-list)
+
+> ## 🌟 Outstanding: browse the interactive atlas
+>
+> **All 1,000 clips — every prompt, every style, every filter — at**
+> **[neta.art H3 1000 Prompt List](https://neta.art/use-cases/en/h3-1000-prompt-list)**
+>
+> Filter by shooting style and subject, flip per-clip prompt / soundscape / music / aspect-ratio / dialogue metadata, and generate or download any clip in one click.
+
+![Interactive atlas — browse and filter all 1,000 H3 clips](assets/atlas-browse.png)
+
+![Single-clip detail card — full prompt, soundscape and music](assets/clip-detail.png)
+
 A curated index and analysis of the **MiniMax H3 1K prompt dataset**. This repo highlights the most reusable prompts, explains H3's 3-field prompt structure, compares H3 against other video models, and points to an interactive atlas of all 1,000 clips.
 
 > **Dataset credit:** the original prompt/video pairs come from [ostris/minimax_h3_1k](https://huggingface.co/datasets/ostris/minimax_h3_1k) on Hugging Face — 1,000 text prompts + 768p (~0.6MP) videos generated with `minimax_h3_fl2va_pruned_int8_convrot.safetensors`, 30 steps.
-
-**Interactive atlas:** browse all 1,000 clips with filters for shooting style and subject, plus per-clip prompt, aspect ratio, dialogue and music metadata, at **[neta.art H3 1000 Prompt List](https://neta.art/use-cases/en/h3-1000-prompt-list)**.
 
 ---
 
