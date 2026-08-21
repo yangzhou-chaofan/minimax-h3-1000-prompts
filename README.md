@@ -1,6 +1,6 @@
 # MiniMax H3 — 1,000-Prompt Curation
 
-[![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-1%2C000%20clips%20%E2%80%94%20every%20prompt%20%E2%80%94%20every%20style-neta.art-blue)](https://neta.art/use-cases/en/h3-1000-prompt-list)
+[![Interactive Atlas](https://img.shields.io/badge/Interactive%20Atlas-1%2C000%20clips%20%E2%80%94%20every%20prompt%20%E2%80%94%20every%20style-blue)](https://neta.art/use-cases/en/h3-1000-prompt-list)
 
 > ## 🌟 Outstanding: browse the interactive atlas
 >
